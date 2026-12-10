@@ -1,7 +1,7 @@
 terraform {
   required_providers {
     random = {
-      source  = "registry.terraform.io/hashicorp/random"
+      source  = "registry.opentofu.org/hashicorp/random"
       version = "~> 3.6"
     }
   }
